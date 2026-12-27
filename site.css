@@ -1,5 +1,4 @@
 :root {
-  color-scheme: light dark;
   font-family: system-ui, sans-serif;
   line-height: 1.65;
 }
@@ -21,3 +20,12 @@ h1, h2 {
 a {
   text-underline-offset: 0.2em;
 }
+
+:root { background: #f6f7f2; color: #152f39; color-scheme: light; }
+nav { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; border-bottom:1px solid #bfcec9; padding-bottom:1rem; }
+nav :first-child { margin-right:auto; font-weight:800; font-size:1.4rem; }
+section { margin:1.25rem 0; padding:1.5rem; border-radius:1rem; background:white; border-left:6px solid #008575; }
+section + section { border-color:#ee9136; }
+section h2 { margin:0; }
+a { color:#005e59; overflow-wrap:anywhere; }
+a:hover { text-decoration-thickness:3px; }
