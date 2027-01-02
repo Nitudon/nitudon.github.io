@@ -26,7 +26,7 @@ nav, footer, .brand, .route {
   gap: .5rem 1rem;
 }
 nav { padding: .85rem 0; }
-nav a, footer a, .contact-link { padding: .55rem 0; font-weight: 700; }
+nav a, footer a { padding: .55rem 0; font-weight: 700; }
 .brand { gap: .55rem; text-decoration: none; color: var(--ink); font-size: 1.15rem; }
 .brand::before {
   content: "";
@@ -84,12 +84,12 @@ details[open] summary::after { content: "−"; }
 details[open] summary { padding-bottom: 0; }
 details p:last-child { margin-bottom: 1rem; }
 
-#contact {
+#contact, #report-ad {
   padding: 1.25rem;
   border-left: .32rem solid var(--link);
   background: #e0f6eb;
   scroll-margin-top: 1rem;
 }
 .mail { font-weight: 700; }
-.contact-link { display: inline-block; margin-top: 1rem; }
+#report-ad:target { border-color: #a34a00; background: #fff2de; }
 footer { border-top: 1px solid var(--rule); padding: 1rem 0 2rem; }
